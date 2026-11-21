@@ -1,0 +1,1 @@
+public enum ShapeGrade { Rough, Fine, Great, Perfect }

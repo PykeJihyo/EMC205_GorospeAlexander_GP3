@@ -27,7 +27,6 @@ public class GameManager : MonoBehaviour
     // Price of one hexagon, as a % of today's 100% Square price
     // An average hexagon gives a ~52% shape, so 0.35 leaves room for profit
     public float hexagonCostPercent = 0.35f;
-    public Material shapeMaterial;
 
     [Header("Live stats")]
     [SerializeField] private GamePhase phase = GamePhase.ChooseDifficulty;
@@ -51,6 +50,7 @@ public class GameManager : MonoBehaviour
     public IDifficultyStrategy Difficulty { get; private set; }
     public bool PassedQuota { get; private set; }
     public HaggleSystem Haggle { get; private set; }
+    public ShapeLookFactory ShapeLooks { get; private set; } // Flyweight Factory, on this same GameObject
 
     // MVVM Model events: the HudViewModel listens to these.
     public event System.Action MoneyChanged;
@@ -76,6 +76,7 @@ public class GameManager : MonoBehaviour
 
         NPC.Active.Clear();
 
+        ShapeLooks = GetComponent<ShapeLookFactory>();
         Haggle = new HaggleSystem();
         inventory.Init(layout);
     }

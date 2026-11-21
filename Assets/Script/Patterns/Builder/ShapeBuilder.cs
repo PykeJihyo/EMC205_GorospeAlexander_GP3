@@ -26,14 +26,15 @@ public class ShapeBuilder
     // The final step: actually create the GameObject.
     public ShapeItem Build()
     {
+        ShapeLook look = GameManager.Instance.ShapeLooks.GetLook(perfectness); // Flyweight: shared look
+
         GameObject shapeObject = GameObject.CreatePrimitive(GetPrimitive(type));
         shapeObject.name = $"{type} [{perfectness}%]";
-        shapeObject.GetComponent<Renderer>().sharedMaterial = GameManager.Instance.shapeMaterial;
-
-        ApplyImperfectLook(shapeObject);
+        shapeObject.GetComponent<Renderer>().sharedMaterial = look.Material; // shared, not copied
+        shapeObject.transform.localScale = GetImperfectScale();
 
         ShapeItem item = shapeObject.AddComponent<ShapeItem>();
-        item.Initialize(type, perfectness);
+        item.Initialize(type, perfectness, look);
         return item;
     }
 
@@ -42,20 +43,14 @@ public class ShapeBuilder
         switch (shapeType)
         {
             case ShapeType.Circle: return PrimitiveType.Sphere;
-            default: return PrimitiveType.Cube; // Square (and Rectangle, stretched below)
+            default: return PrimitiveType.Cube; // Square (and Triangle, stretched below)
         }
     }
 
-    // Less perfect = greyer and more squashed. A 100% shape is a clean white cube.
-    private void ApplyImperfectLook(GameObject shapeObject)
+    // Less perfect = more squashed. This size is unique to each shape (extrinsic state).
+    private Vector3 GetImperfectScale()
     {
-        float quality = perfectness / 100f;
-        Color color = Color.Lerp(Color.gray * 0.6f, Color.white, quality);
-        Material mat = shapeObject.GetComponent<Renderer>().material;
-        if (mat.HasProperty("_BaseColor")) mat.SetColor("_BaseColor", color); // URP Lit shader
-        if (mat.HasProperty("_Color")) mat.SetColor("_Color", color);         // Built-in Standard shader
-
-        float maxDistortion = 0.6f * (1f - quality);
+        float maxDistortion = 0.6f * (1f - perfectness / 100f);
         Vector3 scale = new Vector3(
             1f + Random.Range(-maxDistortion, maxDistortion),
             1f + Random.Range(-maxDistortion, maxDistortion),
@@ -63,6 +58,6 @@ public class ShapeBuilder
 
         if (type == ShapeType.Triangle) scale.x *= 1.8f;
 
-        shapeObject.transform.localScale = scale * 0.8f;
+        return scale * 0.8f;
     }
 }
