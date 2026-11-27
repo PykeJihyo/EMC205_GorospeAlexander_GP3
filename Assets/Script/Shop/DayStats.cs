@@ -1,5 +1,5 @@
 
-// [System.Serializable] lets you see it in the GameManager's Inspector while playing.
+// [System.Serializable] lets you see it in DayProgress's Inspector while playing.
 [System.Serializable]
 public class DayStats
 {

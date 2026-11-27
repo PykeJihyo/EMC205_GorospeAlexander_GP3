@@ -1,1 +1,0 @@
-public enum ShapeType { Square, Circle, Triangle }

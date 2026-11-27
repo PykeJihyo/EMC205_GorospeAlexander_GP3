@@ -41,7 +41,7 @@ public class NPCFactory : MonoBehaviour
         else if (Random.value < profile.SellChance) intent = VisitIntent.Sell;
         else intent = VisitIntent.Buy;
 
-        float marketPrice = GameManager.Instance.GetMarketPrice(ShapeType.Square);
+        float marketPrice = GameManager.Instance.Market.PriceToday;
         float budget = Mathf.Round(marketPrice * Random.Range(profile.BudgetPercent.x, profile.BudgetPercent.y));
 
         ShapeItem shapeForSale = null;

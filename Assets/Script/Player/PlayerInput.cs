@@ -11,8 +11,7 @@ public class PlayerInput : MonoBehaviour
 
         bool leftClick = Mouse.current.leftButton.wasPressedThisFrame;
         bool rightClick = Mouse.current.rightButton.wasPressedThisFrame;
-        bool shopIsActive = gm.Phase == GamePhase.Preparation || gm.Phase == GamePhase.ShopOpen;
-        if (!shopIsActive || (!leftClick && !rightClick)) return;
+        if (!gm.ShopIsActive || (!leftClick && !rightClick)) return;
 
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 

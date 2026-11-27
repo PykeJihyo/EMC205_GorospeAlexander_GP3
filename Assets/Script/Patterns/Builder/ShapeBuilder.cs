@@ -1,14 +1,14 @@
 using UnityEngine;
 
+// Builds a shape step by step. Build() creates the GameObject.
 public class ShapeBuilder
 {
-    // Settings collected before Build(). These defaults are used if a step is skipped.
-    private ShapeType type = ShapeType.Square;
-    private float perfectness = 50f;
+    private ShapeDefinition shape;
+    private float perfectness = 50f; // used if no perfectness step is called
 
-    public ShapeBuilder OfType(ShapeType shapeType)
+    public ShapeBuilder OfShape(ShapeDefinition definition)
     {
-        type = shapeType;
+        shape = definition;
         return this;
     }
 
@@ -23,28 +23,18 @@ public class ShapeBuilder
         return WithPerfectness(Random.Range(min, max));
     }
 
-    // The final step: actually create the GameObject.
     public ShapeItem Build()
     {
         ShapeLook look = GameManager.Instance.ShapeLooks.GetLook(perfectness); // Flyweight: shared look
 
-        GameObject shapeObject = GameObject.CreatePrimitive(GetPrimitive(type));
-        shapeObject.name = $"{type} [{perfectness}%]";
+        GameObject shapeObject = GameObject.CreatePrimitive(shape.primitive);
+        shapeObject.name = $"{shape.displayName} [{perfectness}%]";
         shapeObject.GetComponent<Renderer>().sharedMaterial = look.Material; // shared, not copied
-        shapeObject.transform.localScale = GetImperfectScale();
+        shapeObject.transform.localScale = Vector3.Scale(shape.baseScale, GetImperfectScale());
 
         ShapeItem item = shapeObject.AddComponent<ShapeItem>();
-        item.Initialize(type, perfectness, look);
+        item.Initialize(shape, perfectness, look);
         return item;
-    }
-
-    private static PrimitiveType GetPrimitive(ShapeType shapeType)
-    {
-        switch (shapeType)
-        {
-            case ShapeType.Circle: return PrimitiveType.Sphere;
-            default: return PrimitiveType.Cube; // Square (and Triangle, stretched below)
-        }
     }
 
     // Less perfect = more squashed. This size is unique to each shape (extrinsic state).
@@ -55,8 +45,6 @@ public class ShapeBuilder
             1f + Random.Range(-maxDistortion, maxDistortion),
             1f + Random.Range(-maxDistortion, maxDistortion),
             1f + Random.Range(-maxDistortion, maxDistortion));
-
-        if (type == ShapeType.Triangle) scale.x *= 1.8f;
 
         return scale * 0.8f;
     }

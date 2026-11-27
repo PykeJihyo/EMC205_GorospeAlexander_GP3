@@ -8,7 +8,7 @@ public class InventoryManager : MonoBehaviour
     private ShapeItem[] displayShapes;
     private ShapeItem[] inventoryShapes;
 
-    // Called by GameManager once ShopLayout is confirmed to be set up.
+    // Called by GameManager in Awake.
     public void Init(ShopLayout layout)
     {
         displayPoints = layout.displaySlots;

@@ -15,7 +15,7 @@ public interface IDifficultyStrategy
     // Seconds between visitors (random between x and y).
     Vector2 SpawnInterval { get; }
 
-    // Day 1 quota = today's 100% Square price x this number.
+    // Day 1 quota = today's market price x this number.
     float QuotaFactor { get; }
 
     // Quota grows by this % every day, on top of the previous day (0.15 = +15% per day).

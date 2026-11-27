@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class HaggleSystem
 {
     public Customer Customer { get; private set; }
@@ -35,7 +33,7 @@ public class HaggleSystem
         }
 
         GameManager gm = GameManager.Instance;
-        if (gm.Money < Customer.CurrentPrice) { reason = "Not enough money"; return false; }
+        if (!gm.Wallet.CanAfford(Customer.CurrentPrice)) { reason = "Not enough money"; return false; }
         if (!gm.inventory.HasFreeSlot) { reason = "Inventory full"; return false; }
         return true;
     }
@@ -46,29 +44,20 @@ public class HaggleSystem
         if (!CanAccept(out reason)) return;
 
         GameManager gm = GameManager.Instance;
-        DayStats stats = gm.Stats;
         float price = Customer.CurrentPrice;
 
         if (Customer.Intent == VisitIntent.Buy)
         {
             ShapeItem shape = Customer.WantedShape;
-            float trueValue = shape.GetTrueValue();
-
-            gm.RecordSale(price);
-            stats.lossFromUnderselling += Mathf.Max(0f, trueValue - price);
-
+            gm.Progress.RecordSale(price, shape.GetTrueValue());
+            gm.Wallet.Add(price);
             gm.inventory.SellShape(shape);
         }
         else
         {
             ShapeItem shape = Customer.GiveShapeForSale();
-            float trueValue = shape.GetTrueValue();
-
-            gm.TrySpendMoney(price);
-            stats.moneySpent += price;
-            stats.shapesBought++;
-            stats.lossFromOverpaying += Mathf.Max(0f, price - trueValue);
-
+            gm.Progress.RecordPurchase(price, shape.GetTrueValue());
+            gm.Wallet.TrySpend(price);
             gm.inventory.TryAdd(shape);
         }
 

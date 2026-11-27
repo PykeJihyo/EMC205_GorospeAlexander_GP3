@@ -65,8 +65,7 @@ public class Thief : NPC, IInteractable
         if (StolenShape != null)
         {
             GameManager gm = GameManager.Instance;
-            gm.Stats.shapesStolen++;
-            gm.Stats.valueLostToThieves += StolenShape.GetTrueValue();
+            gm.Progress.RecordTheft(StolenShape.GetTrueValue());
             gm.inventory.LoseStolen(StolenShape);
             StolenShape = null;
         }

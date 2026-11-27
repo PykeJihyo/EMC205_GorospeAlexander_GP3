@@ -13,8 +13,8 @@ public class CatchThiefCommand : ICommand
 
         GameManager gm = GameManager.Instance;
         gm.inventory.ReturnStolen(thief.GiveBackShape());
-        gm.Stats.thievesCaught++;
-        gm.ui.ShowMessage("Thief caught! Shape recovered.");
+        gm.Progress.RecordThiefCaught();
+        gm.panels.ShowMessage("Thief caught! Shape recovered.");
 
         thief.Say("Busted...");
         thief.LeaveShop();

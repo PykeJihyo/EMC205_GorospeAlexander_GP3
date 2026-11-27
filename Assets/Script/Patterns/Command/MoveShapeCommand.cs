@@ -15,7 +15,7 @@ public class MoveShapeCommand : ICommand
         if (!inventory.TryMove(shape))
         {
             string full = shape.IsOnDisplay ? "The Inventory Table" : "The Display Table";
-            GameManager.Instance.ui.ShowMessage($"{full} is full.");
+            GameManager.Instance.panels.ShowMessage($"{full} is full.");
         }
     }
 }

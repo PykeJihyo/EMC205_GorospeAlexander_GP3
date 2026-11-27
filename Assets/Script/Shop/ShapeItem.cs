@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ShapeItem : MonoBehaviour, IInteractable
 {
-    public ShapeType Type { get; private set; }
+    public ShapeDefinition Definition { get; private set; } // what kind of shape (Square, ...)
     public float Perfectness { get; private set; } // 1 - 100
     public Vector3 OriginalScale { get; private set; }
     public ShapeLook Look { get; private set; } // shared Flyweight: grade, color, material
@@ -14,9 +14,9 @@ public class ShapeItem : MonoBehaviour, IInteractable
 
     private WorldLabel label;
 
-    public void Initialize(ShapeType type, float perfectness, ShapeLook look)
+    public void Initialize(ShapeDefinition definition, float perfectness, ShapeLook look)
     {
-        Type = type;
+        Definition = definition;
         Perfectness = perfectness;
         Look = look;
         OriginalScale = transform.localScale;
@@ -30,10 +30,10 @@ public class ShapeItem : MonoBehaviour, IInteractable
         if (label != null) label.Visible = !IsStolen;
     }
 
-    // The hidden "fair" price: today's 100% price x perfectness.
+    // The hidden "fair" price: today's 100% price for this shape x perfectness.
     public float GetTrueValue()
     {
-        float marketPrice = GameManager.Instance.GetMarketPrice(Type);
+        float marketPrice = GameManager.Instance.Market.GetPrice(Definition);
         return Mathf.Round(marketPrice * Perfectness / 100f);
     }
 
