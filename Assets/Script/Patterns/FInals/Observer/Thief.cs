@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class Thief : NPC, IInteractable
 {
+    // Observer pattern (Subject): any script can subscribe; the thief never knows who is listening.
+    public static event System.Action<Thief> ThiefCaught;
+
     public float fleeSpeedMultiplier = 1.3f;
 
     public bool IsBold { get; private set; } // bold thieves steal even while you're watching
@@ -48,11 +51,13 @@ public class Thief : NPC, IInteractable
         MoveSpeed = normalSpeed * fleeSpeedMultiplier;
     }
 
+    // Caught: hands the shape back and slows down to walking speed.
     public ShapeItem GiveBackShape()
     {
         ShapeItem shape = StolenShape;
         StolenShape = null;
         MoveSpeed = normalSpeed;
+        ThiefCaught?.Invoke(this); // notify every subscriber
         return shape;
     }
 

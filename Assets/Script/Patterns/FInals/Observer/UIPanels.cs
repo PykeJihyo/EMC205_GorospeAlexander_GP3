@@ -18,6 +18,12 @@ public class UIPanels : MonoBehaviour
     // A menu panel is open = not watching the store. Thieves' window.
     public bool IsMenuOpen => marketOpen || hexagonOpen || revealOpen;
 
+    // Observer: shows the catch popup when any thief is caught.
+    void OnEnable() { Thief.ThiefCaught += OnThiefCaught; }
+    void OnDisable() { Thief.ThiefCaught -= OnThiefCaught; }
+
+    private void OnThiefCaught(Thief thief) { ShowMessage("Thief caught! Shape recovered."); }
+
     void Update()
     {
         GameManager gm = GameManager.Instance;

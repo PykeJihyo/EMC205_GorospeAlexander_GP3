@@ -162,6 +162,7 @@ GameObject:
   - component: {fileID: 27048831}
   - component: {fileID: 27048830}
   - component: {fileID: 27048829}
+  - component: {fileID: 27048832}
   m_Layer: 5
   m_Name: Check Inventory
   m_TagString: Untagged
@@ -233,8 +234,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 27048832}
+        m_TargetAssemblyTypeName: HudButtons, Assembly-CSharp
         m_MethodName: CheckInventory
         m_Mode: 1
         m_Arguments:
@@ -283,6 +284,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 27048827}
   m_CullTransparentMesh: 1
+--- !u!114 &27048832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 27048827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a001455bbeacecc4090f6d94fd25664b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HudButtons
 --- !u!1 &33486493
 GameObject:
   m_ObjectHideFlags: 0
@@ -297,6 +310,7 @@ GameObject:
   - component: {fileID: 33486497}
   - component: {fileID: 33486496}
   - component: {fileID: 33486495}
+  - component: {fileID: 33486500}
   m_Layer: 5
   m_Name: Open Store
   m_TagString: Untagged
@@ -393,8 +407,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 33486500}
+        m_TargetAssemblyTypeName: HudButtons, Assembly-CSharp
         m_MethodName: OpenStore
         m_Mode: 1
         m_Arguments:
@@ -443,6 +457,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 33486493}
   m_CullTransparentMesh: 1
+--- !u!114 &33486500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33486493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a001455bbeacecc4090f6d94fd25664b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HudButtons
 --- !u!1 &58544091
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,7 +810,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+        m_TargetAssemblyTypeName: UIPanels, Assembly-CSharp
         m_MethodName: CloseMenus
         m_Mode: 1
         m_Arguments:
@@ -1121,6 +1147,7 @@ GameObject:
   - component: {fileID: 168000633}
   - component: {fileID: 168000632}
   - component: {fileID: 168000631}
+  - component: {fileID: 168000636}
   m_Layer: 5
   m_Name: Check Market
   m_TagString: Untagged
@@ -1217,8 +1244,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 168000636}
+        m_TargetAssemblyTypeName: HudButtons, Assembly-CSharp
         m_MethodName: ToggleMarket
         m_Mode: 1
         m_Arguments:
@@ -1267,6 +1294,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 168000629}
   m_CullTransparentMesh: 1
+--- !u!114 &168000636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168000629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a001455bbeacecc4090f6d94fd25664b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HudButtons
 --- !u!1 &194027001
 GameObject:
   m_ObjectHideFlags: 0
@@ -2166,6 +2205,7 @@ GameObject:
   - component: {fileID: 350900868}
   - component: {fileID: 350900867}
   - component: {fileID: 350900866}
+  - component: {fileID: 350900869}
   m_Layer: 5
   m_Name: Hard
   m_TagString: Untagged
@@ -2237,8 +2277,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 350900869}
+        m_TargetAssemblyTypeName: TitleButtons, Assembly-CSharp
         m_MethodName: ChooseHard
         m_Mode: 1
         m_Arguments:
@@ -2287,6 +2327,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 350900864}
   m_CullTransparentMesh: 1
+--- !u!114 &350900869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 350900864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d5aeb21caeb19e4d993e3830f1c52ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TitleButtons
 --- !u!1 &358045299
 GameObject:
   m_ObjectHideFlags: 0
@@ -2764,8 +2816,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
-        m_MethodName: CloseMenus
+        m_TargetAssemblyTypeName: UIPanels, Assembly-CSharp
+        m_MethodName: CloseReveal
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2823,6 +2875,12 @@ GameObject:
   m_Component:
   - component: {fileID: 615444192}
   - component: {fileID: 615444193}
+  - component: {fileID: 615444199}
+  - component: {fileID: 615444198}
+  - component: {fileID: 615444197}
+  - component: {fileID: 615444196}
+  - component: {fileID: 615444195}
+  - component: {fileID: 615444194}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -2860,23 +2918,54 @@ MonoBehaviour:
   layout: {fileID: 1269804737}
   inventory: {fileID: 1150897198}
   spawner: {fileID: 325840308}
-  ui: {fileID: 895962069}
+  panels: {fileID: 895962069}
   cameraController: {fileID: 330585548}
-  openHour: 12
-  closeHour: 18
-  realSecondsPerGameHour: 20
-  baseSquarePrice: 100
-  dailyPriceSwing: {x: 0.8, y: 1.3}
-  freeHexagonsAtStart: 3
-  hexagonCostPercent: 0.35
-  shapeMaterial: {fileID: 2100000, guid: 879cd7dafed5fdd4c98ca35d3da8358e, type: 2}
   phase: 0
+--- !u!114 &615444194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddeebe6416fcf27428829e0ce6fb5e9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShapeLookFactory
+  baseMaterial: {fileID: 2100000, guid: 879cd7dafed5fdd4c98ca35d3da8358e, type: 2}
+  roughColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
+  fineColor: {r: 0.3, g: 0.6, b: 1, a: 1}
+  greatColor: {r: 0.7, g: 0.4, b: 1, a: 1}
+  perfectColor: {r: 1, g: 0.8, b: 0.2, a: 1}
+--- !u!114 &615444195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9772e23b19821244d9548c3cab39913f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HexagonStock
+  freeHexagonsAtStart: 3
+  owned: 0
+--- !u!114 &615444196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccb232ea8f499e44093d9cb417c28477, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayProgress
   day: 0
-  currentHour: 0
-  money: 0
   quota: 0
-  marketPriceToday: 0
-  hexagonsOwned: 0
   stats:
     salesRevenue: 0
     shapesSold: 0
@@ -2888,6 +2977,53 @@ MonoBehaviour:
     thievesCaught: 0
     lossFromOverpaying: 0
     lossFromUnderselling: 0
+--- !u!114 &615444197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c86ce187b9165a445b807c0d6968cb53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Market
+  shapes:
+  - {fileID: 11400000, guid: 6122856c787be6d49907ee94a2c80522, type: 2}
+  basePrice: 100
+  dailyPriceSwing: {x: 0.8, y: 1.3}
+  hexagonCostPercent: 0.35
+  priceToday: 0
+--- !u!114 &615444198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c2b15e348d6cb40a677b43d2995f39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Wallet
+  money: 0
+--- !u!114 &615444199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615444191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f498cfae8eff1b046ab89fe7f3d8ffca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayClock
+  openHour: 12
+  closeHour: 18
+  realSecondsPerGameHour: 10
+  currentHour: 0
 --- !u!1 &615446642
 GameObject:
   m_ObjectHideFlags: 0
@@ -2900,6 +3036,7 @@ GameObject:
   - component: {fileID: 615446646}
   - component: {fileID: 615446645}
   - component: {fileID: 615446644}
+  - component: {fileID: 615446647}
   m_Layer: 5
   m_Name: Decline
   m_TagString: Untagged
@@ -2971,8 +3108,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 615446647}
+        m_TargetAssemblyTypeName: HaggleButtons, Assembly-CSharp
         m_MethodName: RefuseDeal
         m_Mode: 1
         m_Arguments:
@@ -3021,6 +3158,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 615446642}
   m_CullTransparentMesh: 1
+--- !u!114 &615446647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 615446642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96cb9d21084942f4f81c33d3028ad39e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaggleButtons
 --- !u!1 &642659089
 GameObject:
   m_ObjectHideFlags: 0
@@ -3992,9 +4141,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 895962067}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6e927b8131d9fb941be65c536b7facea, type: 3}
+  m_Script: {fileID: 11500000, guid: d8a394e1ad69898408c94644d81d4926, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameUI
+  m_EditorClassIdentifier: Assembly-CSharp::UIPanels
 --- !u!1 &914029018
 GameObject:
   m_ObjectHideFlags: 0
@@ -4326,6 +4475,7 @@ GameObject:
   - component: {fileID: 938571695}
   - component: {fileID: 938571694}
   - component: {fileID: 938571693}
+  - component: {fileID: 938571696}
   m_Layer: 5
   m_Name: Medium
   m_TagString: Untagged
@@ -4397,8 +4547,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 938571696}
+        m_TargetAssemblyTypeName: TitleButtons, Assembly-CSharp
         m_MethodName: ChooseMedium
         m_Mode: 1
         m_Arguments:
@@ -4447,6 +4597,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 938571691}
   m_CullTransparentMesh: 1
+--- !u!114 &938571696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938571691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d5aeb21caeb19e4d993e3830f1c52ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TitleButtons
 --- !u!1 &978150812
 GameObject:
   m_ObjectHideFlags: 0
@@ -4459,6 +4621,7 @@ GameObject:
   - component: {fileID: 978150816}
   - component: {fileID: 978150815}
   - component: {fileID: 978150814}
+  - component: {fileID: 978150817}
   m_Layer: 5
   m_Name: Open Hexagon
   m_TagString: Untagged
@@ -4530,8 +4693,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 978150817}
+        m_TargetAssemblyTypeName: HexagonButtons, Assembly-CSharp
         m_MethodName: OpenHexagon
         m_Mode: 1
         m_Arguments:
@@ -4580,6 +4743,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 978150812}
   m_CullTransparentMesh: 1
+--- !u!114 &978150817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978150812}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 233b0c405115fd24dbf6cbf7d6fc1ccb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HexagonButtons
 --- !u!1 &990763260
 GameObject:
   m_ObjectHideFlags: 0
@@ -4866,6 +5041,7 @@ GameObject:
   - component: {fileID: 993115164}
   - component: {fileID: 993115163}
   - component: {fileID: 993115162}
+  - component: {fileID: 993115165}
   m_Layer: 5
   m_Name: Accept Deal
   m_TagString: Untagged
@@ -4937,8 +5113,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 993115165}
+        m_TargetAssemblyTypeName: HaggleButtons, Assembly-CSharp
         m_MethodName: AcceptDeal
         m_Mode: 1
         m_Arguments:
@@ -4987,6 +5163,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 993115160}
   m_CullTransparentMesh: 1
+--- !u!114 &993115165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993115160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96cb9d21084942f4f81c33d3028ad39e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaggleButtons
 --- !u!1 &1032868197
 GameObject:
   m_ObjectHideFlags: 0
@@ -4999,6 +5187,7 @@ GameObject:
   - component: {fileID: 1032868201}
   - component: {fileID: 1032868200}
   - component: {fileID: 1032868199}
+  - component: {fileID: 1032868202}
   m_Layer: 5
   m_Name: Haggle
   m_TagString: Untagged
@@ -5070,8 +5259,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1032868202}
+        m_TargetAssemblyTypeName: HaggleButtons, Assembly-CSharp
         m_MethodName: HaggleDeal
         m_Mode: 1
         m_Arguments:
@@ -5120,6 +5309,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1032868197}
   m_CullTransparentMesh: 1
+--- !u!114 &1032868202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1032868197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96cb9d21084942f4f81c33d3028ad39e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaggleButtons
 --- !u!1 &1078263611
 GameObject:
   m_ObjectHideFlags: 0
@@ -5163,6 +5364,7 @@ GameObject:
   - component: {fileID: 1103169049}
   - component: {fileID: 1103169048}
   - component: {fileID: 1103169047}
+  - component: {fileID: 1103169050}
   m_Layer: 5
   m_Name: Easy
   m_TagString: Untagged
@@ -5234,8 +5436,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1103169050}
+        m_TargetAssemblyTypeName: TitleButtons, Assembly-CSharp
         m_MethodName: ChooseEasy
         m_Mode: 1
         m_Arguments:
@@ -5284,6 +5486,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1103169045}
   m_CullTransparentMesh: 1
+--- !u!114 &1103169050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103169045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d5aeb21caeb19e4d993e3830f1c52ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TitleButtons
 --- !u!1 &1143545529
 GameObject:
   m_ObjectHideFlags: 0
@@ -5593,6 +5807,7 @@ GameObject:
   - component: {fileID: 1243149831}
   - component: {fileID: 1243149830}
   - component: {fileID: 1243149829}
+  - component: {fileID: 1243149832}
   m_Layer: 5
   m_Name: Change Difficulty
   m_TagString: Untagged
@@ -5664,8 +5879,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1243149832}
+        m_TargetAssemblyTypeName: DayReportButtons, Assembly-CSharp
         m_MethodName: ChangeDifficulty
         m_Mode: 1
         m_Arguments:
@@ -5714,6 +5929,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1243149827}
   m_CullTransparentMesh: 1
+--- !u!114 &1243149832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243149827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3a6c003e586dd54d885607571fd2277, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayReportButtons
 --- !u!1 &1269804735
 GameObject:
   m_ObjectHideFlags: 0
@@ -6120,6 +6347,7 @@ GameObject:
   - component: {fileID: 1390123463}
   - component: {fileID: 1390123462}
   - component: {fileID: 1390123461}
+  - component: {fileID: 1390123464}
   m_Layer: 5
   m_Name: Next Day
   m_TagString: Untagged
@@ -6191,8 +6419,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1390123464}
+        m_TargetAssemblyTypeName: DayReportButtons, Assembly-CSharp
         m_MethodName: NextDay
         m_Mode: 1
         m_Arguments:
@@ -6241,6 +6469,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1390123459}
   m_CullTransparentMesh: 1
+--- !u!114 &1390123464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390123459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3a6c003e586dd54d885607571fd2277, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayReportButtons
 --- !u!1 &1405004545
 GameObject:
   m_ObjectHideFlags: 0
@@ -6284,6 +6524,7 @@ GameObject:
   - component: {fileID: 1438433725}
   - component: {fileID: 1438433724}
   - component: {fileID: 1438433723}
+  - component: {fileID: 1438433726}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -6356,7 +6597,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+        m_TargetAssemblyTypeName: UIPanels, Assembly-CSharp
         m_MethodName: CloseMenus
         m_Mode: 1
         m_Arguments:
@@ -6405,6 +6646,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1438433721}
   m_CullTransparentMesh: 1
+--- !u!114 &1438433726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438433721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 233b0c405115fd24dbf6cbf7d6fc1ccb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HexagonButtons
 --- !u!1 &1441699294
 GameObject:
   m_ObjectHideFlags: 0
@@ -7936,6 +8189,7 @@ GameObject:
   - component: {fileID: 1844366354}
   - component: {fileID: 1844366353}
   - component: {fileID: 1844366352}
+  - component: {fileID: 1844366355}
   m_Layer: 5
   m_Name: Buy
   m_TagString: Untagged
@@ -8007,8 +8261,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1844366355}
+        m_TargetAssemblyTypeName: HexagonButtons, Assembly-CSharp
         m_MethodName: BuyHexagon
         m_Mode: 1
         m_Arguments:
@@ -8057,6 +8311,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1844366350}
   m_CullTransparentMesh: 1
+--- !u!114 &1844366355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844366350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 233b0c405115fd24dbf6cbf7d6fc1ccb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HexagonButtons
 --- !u!1 &1847608745
 GameObject:
   m_ObjectHideFlags: 0
@@ -8357,6 +8623,7 @@ GameObject:
   - component: {fileID: 1872518932}
   - component: {fileID: 1872518931}
   - component: {fileID: 1872518930}
+  - component: {fileID: 1872518934}
   - component: {fileID: 1872518933}
   m_Layer: 5
   m_Name: HUD
@@ -8434,15 +8701,27 @@ MonoBehaviour:
   m_GameObject: {fileID: 1872518928}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f2c958496fbebb43b4c1762526d5f72, type: 3}
+  m_Script: {fileID: 11500000, guid: 9c3221eb81a8aed4dbdfd520eead3292, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HudView
+  m_EditorClassIdentifier: Assembly-CSharp::DayView
   dayText: {fileID: 99829660}
+  quotaText: {fileID: 1952863717}
+  quotaMetColor: {r: 1, g: 0.8, b: 0.2, a: 1}
+--- !u!114 &1872518934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1872518928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e93daaf0d331b3c4ba5dafdd62b56067, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoneyView
   moneyText: {fileID: 1463515530}
-  salesText: {fileID: 1952863717}
   gainColor: {r: 0, g: 1, b: 0, a: 1}
   lossColor: {r: 1, g: 0, b: 0, a: 1}
-  quotaMetColor: {r: 1, g: 0.8, b: 0.2, a: 1}
   popScale: 1.3
   settleSpeed: 4
 --- !u!1 &1895203051
@@ -8457,6 +8736,7 @@ GameObject:
   - component: {fileID: 1895203055}
   - component: {fileID: 1895203054}
   - component: {fileID: 1895203053}
+  - component: {fileID: 1895203056}
   m_Layer: 5
   m_Name: Restart
   m_TagString: Untagged
@@ -8528,8 +8808,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 1895203056}
+        m_TargetAssemblyTypeName: DayReportButtons, Assembly-CSharp
         m_MethodName: RestartFromDay1
         m_Mode: 1
         m_Arguments:
@@ -8578,6 +8858,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1895203051}
   m_CullTransparentMesh: 1
+--- !u!114 &1895203056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895203051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3a6c003e586dd54d885607571fd2277, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DayReportButtons
 --- !u!1 &1952863715
 GameObject:
   m_ObjectHideFlags: 0
@@ -9176,6 +9468,7 @@ GameObject:
   - component: {fileID: 2031083776}
   - component: {fileID: 2031083775}
   - component: {fileID: 2031083774}
+  - component: {fileID: 2031083777}
   m_Layer: 5
   m_Name: Hexagons
   m_TagString: Untagged
@@ -9247,8 +9540,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 895962069}
-        m_TargetAssemblyTypeName: GameUI, Assembly-CSharp
+      - m_Target: {fileID: 2031083777}
+        m_TargetAssemblyTypeName: HudButtons, Assembly-CSharp
         m_MethodName: ToggleHexagonTab
         m_Mode: 1
         m_Arguments:
@@ -9297,6 +9590,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2031083772}
   m_CullTransparentMesh: 1
+--- !u!114 &2031083777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031083772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a001455bbeacecc4090f6d94fd25664b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HudButtons
 --- !u!1 &2043858831
 GameObject:
   m_ObjectHideFlags: 0

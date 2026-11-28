@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.UIElements;
 
 // Singleton. Runs the game flow (start, open, close, next day) and gives access to the shop's parts.
 [DefaultExecutionOrder(-100)] // runs its Awake before every other script
@@ -114,13 +113,12 @@ public class GameManager : MonoBehaviour
         Progress.BeginDay(day, Market.PriceToday, Difficulty);
     }
 
-    // Called by DayClock at 6 PM.
+    // Observer: DayClock announces 6 PM. GameManager only handles its own part;
+    // NPCSpawner and CameraController react to the same event on their own.
     private void CloseShop()
     {
         Haggle.Close();
-        spawner.RemoveAllNPCs(); // a thief still holding a shape at closing time gets away with it
         phase = GamePhase.DayReport;
-        cameraController.LookAtShop();
     }
 
     private void ClearShop()

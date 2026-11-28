@@ -55,7 +55,11 @@ public class DayProgress : MonoBehaviour
         stats.valueLostToThieves += value;
     }
 
-    public void RecordThiefCaught()
+    // Observer: counts catches by listening to the thief instead of being called by it.
+    void OnEnable() { Thief.ThiefCaught += OnThiefCaught; }
+    void OnDisable() { Thief.ThiefCaught -= OnThiefCaught; }
+
+    private void OnThiefCaught(Thief thief)
     {
         stats.thievesCaught++;
     }

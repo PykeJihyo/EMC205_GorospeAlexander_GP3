@@ -11,10 +11,7 @@ public class CatchThiefCommand : ICommand
     {
         if (!(thief.CurrentState is ThiefFleeState)) return;
 
-        GameManager gm = GameManager.Instance;
-        gm.inventory.ReturnStolen(thief.GiveBackShape());
-        gm.Progress.RecordThiefCaught();
-        gm.panels.ShowMessage("Thief caught! Shape recovered.");
+        GameManager.Instance.inventory.ReturnStolen(thief.GiveBackShape()); // stats and popup react through ThiefCaught
 
         thief.Say("Busted...");
         thief.LeaveShop();

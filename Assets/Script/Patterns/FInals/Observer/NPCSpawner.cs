@@ -13,6 +13,18 @@ public class NPCSpawner : MonoBehaviour
     void Start()
     {
         if (factory == null) Debug.LogError("NPCSpawner: drag the object with NPCFactory into 'Factory'.");
+        GameManager.Instance.Clock.ClosingTime += OnClosingTime; // Observer: subscribe
+    }
+
+    void OnDestroy()
+    {
+        if (GameManager.Instance != null) GameManager.Instance.Clock.ClosingTime -= OnClosingTime; // unsubscribe
+    }
+
+    // 6 PM: a thief still holding a shape gets away with it.
+    private void OnClosingTime()
+    {
+        RemoveAllNPCs();
     }
 
     public void BeginDay()
